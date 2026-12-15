@@ -9,3 +9,7 @@ This project analyses a loan portfolio of 39,717 loans worth ₹446M, issued bet
 | Total Loans | Total Loan Amount | Total Last Payment | Avg Interest Rate | Good Loans | Bad Loans | |—|—|—|—|—|—| | 39,717 | 446M | 106M | 12.02% | 85.83% | 14.17% |
 
 Power BI also shows total payment of 482.70M, made up of 388.96M principal recovered and 89.91M interest received.
+## Tools Used
+| Tool | What was done | |—|—| | Power Query | Combined the two finance datasets into one | | MySQL | Wrote queries for year-wise loans, grade and sub grade balances, verification status, state-wise loan status and home ownership, including a stored procedure | | Excel | Pivot tables, charts, KPI cards and slicers (year, grade, verification status, home ownership) | | Power BI | Dashboard with KPI cards, 6 charts, a state map and slicers | | Tableau | Dashboard with KPI tiles, 5 charts, a state-wise top 10 and filters |
+## Dashboards
+# Excel Dashboard
