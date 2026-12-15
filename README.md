@@ -19,3 +19,50 @@ Power BI also shows total payment of 482.70M, made up of 388.96M principal recov
 
 <img width="1227" height="601" alt="Screenshot 2026-12-15 120551" src="https://github.com/user-attachments/assets/f83ca509-ea4c-4442-a552-24484d6e3fe3" />
 
+## Tableau Dashboard
+
+<img width="1227" height="670" alt="Screenshot 2026-12-15 121524" src="https://github.com/user-attachments/assets/4f8a314f-9cdc-423e-9e3b-c533c8fcb50b" />
+
+Each dashboard covers year-wise loan amount, grade and sub grade revolving balance, verified vs not verified, state-wise loan status, and home ownership vs payments.
+
+## SQL Queries
+
+| Query | Purpose | |—|—| | Q1 | Year-wise total loans, total, average, minimum and maximum loan amount | | Q2 | Grade and sub grade wise revolving balance | | Q3 | Verified vs not verified total payment (stored procedure) | | Q4 | State-wise and last credit pull date wise loan status (fully paid, charged off, current) | | Q5 | Home ownership vs last payment date, total loans and total last payment |
+
+SQL concepts used: GROUP BY, aggregate functions, date functions (STR_TO_DATE, YEAR), conditional counting, TRIM, stored procedures
+
+## Key Insights
+1.**Loans grew every year:** from 2M in 2007 to about 261M in 2011. 2011 alone is roughly 58% of the total loan amount.
+2.**Healthy repayment:** 85.83% of loans are good (fully paid or current) and 14.17% are bad (charged off). Of 39,717 loans, 32,950 are fully paid, 1,140 are current and 5,627 are charged off.
+3.**Grade B carries the highest revolving balance** (about 160M), followed by grades A and C. Risky grades E, F and G have much smaller balances.
+4.**Verified loans lead payments:** verified loans account for about 45.5% of total payment, not verified 31.8% and source verified 22.6%.
+5.**Home ownership:** borrowers with a mortgage (56M) and renters (42M) make most of the last payments, while owners contribute about 8M.
+6.**State-wise:** California has the most loans, followed by NY, FL, TX and NJ.
+
+## Repository Structure
+
+Bank_loan_analysis/
+├── data/           Finance_1 and Finance_2 datasets
+├── images/         dashboard screenshots
+├── presentation/   final project presentation (PDF)
+├── sql/            SQL queries
+└── README.md
+
+## Project Team (DA - P1435)
+
+Jagadeesh
+Posibabu
+Bhaskar Sai Charan
+Srushti Vikas Sakhare
+Soniya
+Vandana
+Lakshmi Mithra
+
+##Author
+
+RudramJagadeesh, Aspiring Data Analyst | Excel, MySQL, Power BI, Tableau LinkedIn: (www.linkedin.com/in/jagadeesh-rudram552) GitHub: https://github.com/jagadeeshrudram
+
+
+
+
+
