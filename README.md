@@ -3,4 +3,5 @@
 End-to-end analysis of a bank’s loan portfolio (2007-2011) using Power Query, MySQL, Excel, Power BI and Tableau.
 ## Project Overview
 This project analyses a loan portfolio of 39,717 loans worth ₹446M, issued between 2007 and 2011. It looks at loan growth, borrower grades, verification status, home ownership, state-wise loans and repayment performance. Two finance datasets were merged and then analysed with SQL and three dashboard tools.
+
 **Data:** 'Finance_1' and 'Finance_2', merged into one table ('MERGE_FINANCE_TABLES').
