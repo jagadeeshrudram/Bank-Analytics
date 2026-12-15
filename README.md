@@ -14,6 +14,8 @@ Power BI also shows total payment of 482.70M, made up of 388.96M principal recov
 ## Dashboards
 # Excel Dashboard
  <img width="1226" height="536" alt="Screenshot 2026-12-15 120527" src="https://github.com/user-attachments/assets/3373a6fa-c284-4c05-a12a-4d0bf64ee0ef" />
-# Power BI Dashboard
+ 
+## Power BI Dashboard
+
 <img width="1227" height="601" alt="Screenshot 2026-12-15 120551" src="https://github.com/user-attachments/assets/f83ca509-ea4c-4442-a552-24484d6e3fe3" />
 
